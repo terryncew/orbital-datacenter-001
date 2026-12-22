@@ -2,11 +2,24 @@
 
 ## A Comparative Engineering and Economic Study
 
-**Status: computational, AI-assisted research.** Every result in this
-repository is a modeled output of the simulation code in `simulation/`. No
-physical thermal-vacuum validation has been performed. The TVAC coupon test
-described in the paper is the falsification gate for the central thermal
-claim. Nothing here is demonstrated hardware performance.
+Where should AI computation take place: on Earth, or where satellites
+already collect data? This reproducible comparison evaluates twelve
+architecture choices, from conventional radiators to integrated
+structural thermal panels.
+
+At the study's reference point, the structural oscillating-heat-pipe
+panel reduces modeled coupled thermal mass by 60% against the lightweight
+orbital radiator baseline. General-purpose AI is still cheaper on Earth;
+space-native image triage is the one conditional orbital opportunity
+identified by the model. The comparison identifies the inputs and
+breakevens that decide whether that opportunity survives.
+
+**Research status:** computational, AI-assisted study; no hardware
+performance has been demonstrated. The proposed thermal-vacuum (TVAC)
+coupon is the next physical qualification gate for the thermal claim.
+
+[Plain-language summary](SUMMARY.md) · [Run the comparison](#reproduce-it) ·
+[Verification and limitations](VERIFICATION.md)
 
 ## What we found
 
@@ -24,8 +37,8 @@ hyperspectral data (Regime C1/C2).
 | Naive pumped structural panel (A06) vs incumbent | Rejected: +72.3% mass, 76.08% MMOD survival |
 | Liquid droplet radiator (A08) vs incumbent | Rejected: 68.28% MMOD survival, $224,586/kW-yr |
 
-The split verdict: **orbital computing loses for general-purpose AI and wins
-only for space-native edge triage** — where the data is already in orbit and
+The modeled verdict: **terrestrial computing wins for general-purpose AI;
+orbital computing can win for space-native edge triage** — where the data is already in orbit and
 the alternative is downlinking it all. That negative result for Regime C3 is
 a finding of the study, not a footnote: it holds at every launch price from
 $1,500/kg down to $100/kg.

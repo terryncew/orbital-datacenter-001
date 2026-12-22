@@ -28,7 +28,7 @@ would be the first physical check of the most important assumption.
   about 10× more cheaply. The reason is everything else: solar panels,
   batteries, shielding, launch, and replacing dead satellites. That result
   holds even if launch fell to $100/kg.
-- **Orbital computing wins exactly one job: triage in orbit.** When a
+- **The model identifies one conditional orbital advantage: triage in orbit.** When a
   satellite looks at Earth, most of what it sees is clouds or empty ocean.
   Sorting that in orbit and downlinking only the useful scenes is about 3×
   more cost-effective than downlinking everything. But that 3× depends on two
